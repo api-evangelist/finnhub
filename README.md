@@ -74,7 +74,7 @@ Everything profiled for Finnhub is published on APIs.io rather than in this repo
 
 ### APIs (1)
 
-- [Finnhub Default API](https://apis.io/apis/finnhub/finnhub-default-api/) — The Default API from Finnhub — 117 operation(s) for default.
+- [Finnhub Default API](https://apis.io/apis/finnhub/finnhub-default-api/) — The Default API from Finnhub — 118 operation(s) for default.
 
 ### Published properties
 

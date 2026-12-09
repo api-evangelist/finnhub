@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-With the sole mission of democratizing financial data, we are proud to offer a FREE realtime API for stocks, forex and cryptocurrency. With this API, you can access realtime market data from stock exchanges, 10 forex brokers, and 15+ crypto exchanges.
+Finnhub provides a free real‑time stock API delivering market data, global company fundamentals, economic indicators, and alternative data. Their platform offers access to stocks, forex, cryptocurrency, and news via simple HTTP endpoints, supporting both REST and WebSocket streams. Designed to democratize financial data, Finnhub enables developers to build applications with up‑to‑date financial information without cost barriers.
 
 **Areas:** Finance · Market Data · Stocks · Foreign Exchange · Cryptocurrency · Fundamentals · News · WebSocket · Real-Time · Financial Data
 
@@ -104,6 +104,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Finnhub Agentic Access](https://apis.io/agentic-access/finnhub/finnhub-agentic-access/)
 
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [BondProfile](https://apis.io/schemas/finnhub/finnhub-bond-profile/)
+- [BondTickData](https://apis.io/schemas/finnhub/finnhub-bond-tick-data/)
+- [CompanyProfile](https://apis.io/schemas/finnhub/finnhub-company-profile/)
+- [HistoricalNBBO](https://apis.io/schemas/finnhub/finnhub-historical-nbbo/)
+- [SearchBody](https://apis.io/schemas/finnhub/finnhub-search-body/)
+- [TickData](https://apis.io/schemas/finnhub/finnhub-tick-data/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Finnhub Context](https://apis.io/jsonld/finnhub/finnhub-context/)
+
 #### Collections (9)
 
 Postman and Open Collection request collections.
@@ -118,17 +135,19 @@ Postman and Open Collection request collections.
 - [Finnhub Company News Stock API](https://apis.io/collections/finnhub/open-finnhub-stock-api/)
 - [Finnhub API](https://apis.io/collections/finnhub/open-finnhub-swagger-original/)
 
-#### Overlays (1)
+#### Overlays (2)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Finnhub Default Api Openapi Overlay](https://apis.io/overlays/finnhub/finnhub-default-api-openapi-overlay/)
 - [Finnhub Swagger Overlay](https://apis.io/overlays/finnhub/finnhub-swagger-overlay/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Finnhub — asyncapi rules](https://apis.io/rules/finnhub/finnhub-asyncapi-spectral-rules/)
+- [Finnhub API Rules](https://apis.io/rules/finnhub/finnhub-rules/)
 
 #### Security (2)
 
@@ -137,11 +156,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Finnhub Authentication](https://apis.io/security/finnhub/finnhub-authentication/)
 - [Finnhub Domain Security](https://apis.io/security/finnhub/finnhub-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Finnhub Plans Pricing](https://apis.io/plans/finnhub/finnhub-plans-pricing/)
+- [Finnhub Price Estimates](https://apis.io/plans/finnhub/finnhub-price-estimates/)
 
 #### Rate limits (1)
 
@@ -168,18 +188,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 39.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 43.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 50.9 |
+| Contract quality | 52.8 |
 | Contract governance | 15.9 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 43.5 |
-| Access clarity | 42.1 |
+| Access clarity | 59.6 |
 
-**Agent readiness 23.6** — agent-aware
+**Agent readiness 30.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -187,25 +207,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 25.0** — Securities & Market Data
+**Regulatory alignment 19.4** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/finnhub/](https://apis.io/providers/finnhub/).
 
